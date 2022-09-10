@@ -1,4 +1,3 @@
-# Basics
 - **This book delves primarily into "grammar"**, which is defined as the structure of language (morphology and syntax).
 	- "*Grammar is built on the relations between items chosen from lexical word classes*" (Dixon 1), so the [[Lexicon|lexicon]] is important towards an understanding of a language's grammar.
 - **Linguistics' main goal is to describe human language.** This, in turn, gives us insight into the complex systems of languages as a whole.
